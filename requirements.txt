@@ -1,0 +1,7 @@
+streamlit
+faiss-cpu
+PyPDF2
+python-dotenv
+tqdm
+openai
+numpy
